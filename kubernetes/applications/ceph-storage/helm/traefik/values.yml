@@ -28,7 +28,7 @@ fullnameOverride: traefik
 image:
   pullPolicy: IfNotPresent
   repository: traefik
-  tag: v3.8.1
+  tag: v3.8.2
 
 ingressClass:
   enabled: true
