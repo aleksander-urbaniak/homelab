@@ -1,6 +1,6 @@
 services:
   wallos:
-    image: bellamy/wallos:6.2.1
+    image: bellamy/wallos:6.3.0
     environment:
       TZ: ${WALLOS_TZ}
     ports:
